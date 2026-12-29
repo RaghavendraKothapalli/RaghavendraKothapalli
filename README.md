@@ -26,7 +26,7 @@ I'm a final-year computer science student (AI and machine learning) at Lovely Pr
 | --- | --- | --- |
 | [TradeOS](https://raghavendrakothapalli.in/#tradeos) | Invite-only while I build it. The code is private, the [landing page](https://github.com/RaghavendraKothapalli/TradeOS-Landing-Page) is open | React, TypeScript, Binance data |
 | [Kwiko](https://github.com/RaghavendraKothapalli/kwiko) | Not launched yet. One app for customers, shops and riders in Kovvur | React Native, Expo, Supabase |
-| [Clothesline](https://github.com/RaghavendraKothapalli/weather-app) | Working. No key, no install, nothing to build | JavaScript, WebGL, Open-Meteo |
+| [Clothesline](https://github.com/RaghavendraKothapalli/weather-app) | Working. [Open it](https://raghavendrakothapalli.in/weather-app/) for any town | JavaScript, WebGL, Open-Meteo |
 | [Job model](https://github.com/RaghavendraKothapalli/Student-Job-Profile-Suggester) | Working. [Try it in your browser](https://raghavendrakothapalli.in/#model) | Python, XGBoost, Streamlit |
 | [FinGuardRAG](https://raghavendrakothapalli.in/#research) | Capstone research. Design finished, prototype next | Retrieval, embeddings, verification checks |
 
@@ -38,9 +38,3 @@ I'm a final-year computer science student (AI and machine learning) at Lovely Pr
 **Apps:** React, React Native, Expo, Vite<br>
 **Data and backend:** Supabase, PostgreSQL, MongoDB, REST, WebSocket<br>
 **Machine learning:** scikit-learn, XGBoost, Keras, TensorFlow, Pandas
-
-<h3><img src="head-small.svg" width="100%" alt="Smaller things"></h3>
-
-- [Regex matcher](https://github.com/RaghavendraKothapalli/Regex-Pattern-Matcher-Subset-of-Regex-): `.` and `*` matching with dynamic programming, in C++ and JavaScript
-- [String compression](https://github.com/RaghavendraKothapalli/String-Compression-Tool): run-length encoding, in C++ and in the browser
-- [This portfolio's code](https://github.com/RaghavendraKothapalli/RaghavendraKothapalli.github.io): three.js, no build step
