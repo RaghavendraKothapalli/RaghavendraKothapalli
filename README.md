@@ -4,9 +4,14 @@ I'm a final-year computer science student (AI and machine learning) at Lovely Pr
 
 **I'm looking for internships and full-time roles** in AI and machine learning, data, product and software. I graduate in June 2027.
 
-**[Portfolio](https://raghavendrakothapalli.in)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/raghavendrakothapalli)** &nbsp;&nbsp; **[CV](https://raghavendrakothapalli.in/Raghavendra_Kothapalli_CV.pdf)** &nbsp;&nbsp; **[Email](mailto:raghavendra2004.3@gmail.com)**
+<p>
+<a href="https://raghavendrakothapalli.in"><img src="btn-portfolio.svg" height="46" alt="See my portfolio"></a>
+<a href="https://www.linkedin.com/in/raghavendrakothapalli"><img src="btn-linkedin.svg" height="46" alt="LinkedIn"></a>
+<a href="https://raghavendrakothapalli.in/Raghavendra_Kothapalli_CV.pdf"><img src="btn-cv.svg" height="46" alt="Download CV"></a>
+<a href="mailto:raghavendra2004.3@gmail.com"><img src="btn-email.svg" height="46" alt="Email me"></a>
+</p>
 
-## What I'm building
+<h3><img src="head-work.svg" width="100%" alt="What I'm building"></h3>
 
 <a href="https://raghavendrakothapalli.in/#tradeos"><img src="card-tradeos.webp" width="100%" alt="TradeOS, a trading terminal for testing a strategy honestly before risking money on it"></a>
 
@@ -25,15 +30,17 @@ I'm a final-year computer science student (AI and machine learning) at Lovely Pr
 | [Job model](https://github.com/RaghavendraKothapalli/Student-Job-Profile-Suggester) | Working. [Try it in your browser](https://raghavendrakothapalli.in/#model) | Python, XGBoost, Streamlit |
 | [FinGuardRAG](https://raghavendrakothapalli.in/#research) | Capstone research. Design finished, prototype next | Retrieval, embeddings, verification checks |
 
-## Smaller things
+<h3><img src="head-tools.svg" width="100%" alt="What I work with"></h3>
 
-- [Regex matcher](https://github.com/RaghavendraKothapalli/Regex-Pattern-Matcher-Subset-of-Regex-): `.` and `*` matching with dynamic programming, in C++ and JavaScript
-- [String compression](https://github.com/RaghavendraKothapalli/String-Compression-Tool): run-length encoding, in C++ and in the browser
-- [This portfolio's code](https://github.com/RaghavendraKothapalli/RaghavendraKothapalli.github.io): three.js, no build step
-
-## What I work with
+<img src="skills.svg" width="100%" alt="Python, TypeScript, React, TensorFlow, React Native, Supabase and more">
 
 **Languages:** Python, TypeScript, JavaScript, C++, C, SQL<br>
 **Apps:** React, React Native, Expo, Vite<br>
 **Data and backend:** Supabase, PostgreSQL, MongoDB, REST, WebSocket<br>
 **Machine learning:** scikit-learn, XGBoost, Keras, TensorFlow, Pandas
+
+<h3><img src="head-small.svg" width="100%" alt="Smaller things"></h3>
+
+- [Regex matcher](https://github.com/RaghavendraKothapalli/Regex-Pattern-Matcher-Subset-of-Regex-): `.` and `*` matching with dynamic programming, in C++ and JavaScript
+- [String compression](https://github.com/RaghavendraKothapalli/String-Compression-Tool): run-length encoding, in C++ and in the browser
+- [This portfolio's code](https://github.com/RaghavendraKothapalli/RaghavendraKothapalli.github.io): three.js, no build step
